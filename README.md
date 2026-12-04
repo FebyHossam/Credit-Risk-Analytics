@@ -35,14 +35,11 @@ Graduation project for the Professional Data Analysis Track, built on the Home C
  ### Week 3: Data Modeling, Power BI Model and Overview Dashboard
 - **Tasks:**
   - Split the cleaned data into related tables (a fact table and dimension tables) and define keys and relationships.
-  - Run quality checks (row counts, keys) and write the data dictionary.
-  - Define the analysis questions that decision makers care about.
   - Load the data into Power BI, set up the data model and relationships, and create the measures (KPIs).
   - Build the Overview dashboard.
 - **Tools:** SQL, Power BI
 - **Deliverables:**
   - Final tables ready for Power BI, data dictionary, and SQL script for the data model.
-  - Set of analysis questions.
   - Power BI data model with KPI measures.
   - Overview dashboard.
 
@@ -58,8 +55,8 @@ Graduation project for the Professional Data Analysis Track, built on the Home C
 
 ## Roles & Responsibilities :
 
-1. **MAYA Mohammed Alsaadany**: Power BI, Dashboard 1.
-2. **Feby Hossam Mouris Hana**: Power BI, Dashboard 2.
+1. **MAYA Mohammed Alsaadany**: Power BI, Dashboard 2.
+2. **Feby Hossam Mouris Hana**: Power BI, Overview,Dashboard 1.
 3. **Abdallah Mohamed Abdelaziz Elgendy**: Power BI, Dashboard 3.
 4. **Nejar Ahmed Mohamed ElSheikha**: SQL, data cleaning (missing values, duplicates, outliers).
 5. **Zeinab Alaa Ali Ebrahim**: SQL, data modeling (related tables and data dictionary).
@@ -80,3 +77,4 @@ Graduation project for the Professional Data Analysis Track, built on the Home C
 1. **Dataset**: [application_train.csv (Google Drive)](https://drive.google.com/file/d/1_aDmilNPefGGBukW29Dtm1mk_bHVnDqJ/view?usp=sharing)
 2. **Original source**: [Kaggle, Home Credit Default Risk](https://www.kaggle.com/competitions/home-credit-default-risk/data?select=application_train.csv)
 3. **MetaData** : [Dictionary](https://drive.google.com/file/d/1rskbqxkc0myCEYd3m7XxoIojmTIhrdHK/view?usp=drivesdk)
+4. **All Project Files** : [Here](https://drive.google.com/drive/folders/1RH_taDyIyHIunOGLUR8qtdzlCCvQOfpe)
